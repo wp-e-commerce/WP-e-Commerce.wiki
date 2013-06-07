@@ -1,11 +1,12 @@
 This page provides details on WPEC's development schedule, including code freeze dates and target dates for preview and stable releases. These dates are subject to change.
 
-# 3.8.10 (current)
-* **January 3rd**: Development starts
-* **February 10th**: Feature freeze, alpha starts
-* **February 17th**: Code freeze, beta starts
-* **February 24th**: Release candidates
-* **March 2nd**: Official release
+# 3.8.12 (current)
+* **June 10th**: Beta release
+* **June 17th**: Release Candidate
+* **June 24th**: Official Release
 
-# 3.9 (future)
-* **February 24th**: Development starts
+# 3.8.13 (future)
+* **June 10th**: Development starts
+* **June 24th**: Beta release
+* **July 1st**: Release Candidate
+* **July 8th**: Official Release

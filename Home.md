@@ -5,7 +5,7 @@ This wiki is where we maintain living documents that are relevant to people who 
 # Active Development on WPEC
 * [Development Schedule](wiki/Development-Schedule)
 * [Roadmap](wiki/Roadmap)
-* [Current milestone tickets (3.8.12)](https://github.com/wp-e-commerce/WP-e-Commerce/issues?milestone=10&page=1&sort=updated&state=open)
+* [Current milestone tickets (3.8.13)](https://github.com/wp-e-commerce/WP-e-Commerce/issues?milestone=11&page=1&sort=updated&state=open)
 
 # How to contribute code
 * [Coding standards and code quality](wiki/Coding-Standards-and-Code-Quality)

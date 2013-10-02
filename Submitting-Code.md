@@ -59,7 +59,7 @@ When you're happy with your changes, push it to your remote fork:
 
 Before submitting a pull request, please make sure there's already an issue ticket detailing the reason why you want to make this change. If there isn't, you need to create it. Basically we need to separate the comments on the issue and the comments on the pull request.
 
-Once that's done, go to the [official WPEC GitHub page](https://github.com/wp-e-commerce/WP-e-Commerce) and click the "Pull Request" button. `base repo` should be set to the official WPEC repo, and `base branch` should be set to master. `head repo` should be your fork, and `head branch` should be the branch that you made your changes on.
+Once that's done, go to the [official WPEC GitHub page](https://github.com/wp-e-commerce/WP-e-Commerce) and click the "Pull Request" button. Click the small link "compare across forks". Then set `base fork` drop-down should be set to the official WPEC repo, and `base branch` should be set to master. `head fork` should be your fork, and `head branch` should be the branch that you made your changes on.
 
 When specifying the title and description of the pull request, make sure you refer to the issue ticket explaining the reason why this change needs to be made (e.g. #2611 to refer to issue number 2611).
 

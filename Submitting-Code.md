@@ -9,7 +9,6 @@ You can skip this section and proceed to [Submitting Pull Request](#pull-request
 ## Clone WP e-Commerce to your local machine
 Use either of these commands:
 
-	git clone git@github.com:wp-e-commerce/WP-e-Commerce.git
 	git clone https://github.com/wp-e-commerce/WP-e-Commerce.git
 
 ## Fork and fetch
@@ -17,7 +16,6 @@ Fork WP e-Commerce by clicking that little "Fork" button on the top right of thi
 
 Now you need to add your fork as a "remote" source on your local copy of WP e-Commerce. Use either of these commands, replacing "your_user_name" with, well, your user name.
 
-	git remote add my_fork git@github.com:your_user_name/WP-e-Commerce.git
 	git remote add my_fork https://github.com/your_user_name/WP-e-Commerce.git
 
 Confirm that your fork is added as a remote source by running `git remote`, you'll see `my_fork` is listed along with `origin`.

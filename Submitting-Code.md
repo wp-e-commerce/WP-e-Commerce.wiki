@@ -7,9 +7,12 @@ First you need to prepare a local git copy of our repo as well as your fork.
 You can skip this section and proceed to [Submitting Pull Request](#pull-request) if you already got this under control.
 
 ## Clone WP e-Commerce to your local machine
-Use either of these commands:
+Clone WP e-Commerce and change directory:
 
-	git clone https://github.com/wp-e-commerce/WP-e-Commerce.git
+```
+git clone https://github.com/wp-e-commerce/WP-e-Commerce.git wp-e-commerce
+cd wp-e-commerce
+```
 
 ## Fork and fetch
 Fork WP e-Commerce by clicking that little "Fork" button on the top right of this page. Now you'll have your own {your_user_name}/WP-e-Commerce repo on GitHub.

@@ -24,7 +24,7 @@ Confirm that your fork is added as a remote source by running `git remote`, you'
 
 Fetch your fork's contents so that it's all present in your local index.
 
-	git fetch fork
+	git fetch my_fork
 
 Confirm that all of your fork's branches and tags are all tracked by running `git remote show my_fork`.
 

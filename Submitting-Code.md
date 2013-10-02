@@ -17,7 +17,7 @@ cd wp-e-commerce
 ## Fork and fetch
 Fork WP e-Commerce by clicking that little "Fork" button on the top right of this page. Now you'll have your own {your_user_name}/WP-e-Commerce repo on GitHub.
 
-Now you need to add your fork as a "remote" source on your local copy of WP e-Commerce. Use either of these commands, replacing "your_user_name" with, well, your user name.
+Now you need to add your fork as a "remote" source on your local copy of WP e-Commerce. Use the following command, replacing "your_user_name" with, well, your user name.
 
 	git remote add my_fork https://github.com/your_user_name/WP-e-Commerce.git
 

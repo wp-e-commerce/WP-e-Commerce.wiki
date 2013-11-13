@@ -179,11 +179,23 @@ To avoid doing this, there are 2 ways:
 
 * For attributes that do not represent data columns, avoid creating setters (getters might be fine in some cases), and instead focus on what you want to do with that attribute. For example, `$bank_account->withdraw()` and `$bank_account->deposit()` but avoid `$bank_account->set_balance()`.
 
-## Avoid magic methods
+### Avoid `__get()` and `__set()`
 
-Magic methods, especially `__get()` and `__set()` , should be avoided. We're not saying they're bad, we just don't want any code that implies magic and lets attributes be accessed and modified directly. Try to come up with a policy of your class' behavior: what should be accessed or modified from the outside, and what should not. And then create explicit getters / setters if necessary from there.
+When writing a getter / setter method, do not use magic `__get()` and `__set()`. We know WordPress uses those magic methods in a few places (most notably `WP_Post`), and we attempted to conform, but eventually we decided to steer clear of this approach for a few reasons:
 
-We know WordPress core uses those magic methods in a few places, but no thanks.
+* It makes your class seemingly easier to use, but debugging the class will be a nightmare. It's hard to tell whether the attributes you're accessing are raw or processed.
+
+* Magic getters and setters are slower than a normal getter / setter method.
+    
+* Inside the class scope, accessing or modifying the attributes will bypass `__get()` and `__set()`. So you'll end up with a lot of `$this->__get( 'my_attribute' )` rather than `$this->my_attribute`.
+
+* You can't manipulate the magic attribute by using `++`, `--`, `+=`, `-=` etc. You will have to explicitly write it as: `$object->attribute = $object->attribute * 2` rather than: `$object->attribute *= 2`. Sure some people would argue that the latter is less readable anyways. But still, we would like to avoid gotchas like this.
+
+* Code hinting and autocomplete become less useful. Although you can use `@property` tag to document magic attributes, it's not worth the effort maintaining those tags.
+
+A couple of good resources:
+[Google Developers: Avoid writing naive getters and setters](https://developers.google.com/speed/articles/optimizing-php?csw=1)
+[Tell, Don't Ask](http://pragprog.com/articles/tell-dont-ask)
 
 # Debugging
 

@@ -1,4 +1,4 @@
-Our user documentation currently resides at http://docs.getshopped.org.
+Our user documentation currently resides at http://docs.wpecommerce.org.
 
 If you're interested in contributing contents to that site, the workflow will be as follows:
 

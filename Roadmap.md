@@ -1,6 +1,6 @@
-This page provides details on WPEC roadmap for each releases. Fore more details of each item, follow the link to the corresponding issue ticket.
+This page provides details on the WP eCommerce roadmap for each releases. Fore more details of each item, follow the link to the corresponding issue ticket.
 
-Primary focus for this release:
+Primary focus for this release (4.0):
 
 ## Major
 ##### (Headline changes that would be sad to punt.)
